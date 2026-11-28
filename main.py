@@ -15,7 +15,7 @@ def main():
     for sql in sql_statements:
         i= i+1
         if sql.strip().upper().startswith(("EXEC ", "EXECUTE ", "CALL ")):
-            print("FLAG: macro/procedure call, lineage not recoverable from log text")
+            print(f"FLAG: macro/procedure call{i}:{sql}, lineage not recoverable from log text")
             continue
         try:
             tree = sqlglot.parse_one(sql, read="teradata")   # SQL text → tree
