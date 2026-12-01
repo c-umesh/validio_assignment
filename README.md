@@ -81,6 +81,6 @@ Input file is set in `main.py`: `data/query_log.sql` (the assignment's sample, d
 - **Real Validio API:** replace the mock with a real call using an API key
 - **Verification:** check in Validio's Catalog that the expected lineage exists, since the endpoint returns 200 even for events it doesn't process.
 - **Monitoring:** counts per run (statements, lineage entries, macros, failures, events sent/failed) and alerts.
-- **Testing:** turn the cases in `extended_query_log.sql` into automated tests, so defects from code changes are caught early
+- **Testing:** turn the cases in `test_extended_query_log.sql` into automated tests, so defects from code changes are caught early
 
 Repository: https://github.com/c-umesh/validio_assignment

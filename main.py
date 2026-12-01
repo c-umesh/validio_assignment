@@ -9,7 +9,7 @@ from build_and_upload_api import build_event_for_api, call_validio_api_with_retr
 def main():
     lineage=[]
     temp_tables={}
-    file_path = "data/query_log.sql" # path to the sql log file as per assignment. use extended_query_log.sql for other test cases
+    file_path = "data/query_log.sql" # path to the sql log file as per assignment. use test_extended_query_log.sql for other test cases
     sql_statements=read_sql_statements(file_path)
     i=0
     for sql in sql_statements:

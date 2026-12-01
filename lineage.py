@@ -49,7 +49,7 @@ def get_table_lineage (tree,temp_tables):
     
     if is_table_volatile(tree):        
         temp_tables[full_name(target_table_node)] =sources
-        print(f"INFO: target table{full_name(target_table_node)} is volatile/temp table log. Special handling;add target as dictionary ")
+        print(f"INFO: target table {full_name(target_table_node)} is volatile/temp table log. Special handling;add target as dictionary ")
         return None  
 
     return (full_name(target_table_node), sources)
