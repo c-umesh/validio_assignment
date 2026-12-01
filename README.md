@@ -7,7 +7,7 @@ Validio's **OpenLineage endpoint** (`POST /openlineage/v1/lineage`). The upload 
 **Run:** `uv run main.py` (uv installs Python and the pinned `sqlglot` from `uv.lock`).
 Without uv: `pip install -r requirements.txt`, then `python main.py`.
 Input file is set in `main.py`: `data/query_log.sql` (the assignment's sample, default) or
-`data/extended_query_log.sql` (extra cases: MERGE, `SELECT *`, a broken statement, two temp tables, a plain SELECT).
+`data/test_extended_query_log.sql` (extra cases: MERGE, `SELECT *`, a broken statement, two temp tables, a plain SELECT).
 
 ## Architecture (prototype)
 
